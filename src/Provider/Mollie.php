@@ -61,38 +61,55 @@ class Mollie extends AbstractProvider
      * In order to access the Mollie API endpoints on behalf of your app user, your
      * app should request the appropriate scope permissions.
      *
-     * @see https://docs.mollie.com/oauth/permissions
+     * @see https://docs.mollie.com/docs/permissions
      */
-    const SCOPE_PAYMENTS_READ           = 'payments.read';
-    const SCOPE_PAYMENTS_WRITE          = 'payments.write';
-    const SCOPE_SESSIONS_WRITE          = 'sessions.write';
-    const SCOPE_REFUNDS_READ            = 'refunds.read';
-    const SCOPE_REFUNDS_WRITE           = 'refunds.write';
-    const SCOPE_CUSTOMERS_READ          = 'customers.read';
-    const SCOPE_CUSTOMERS_WRITE         = 'customers.write';
-    const SCOPE_MANDATES_READ           = 'mandates.read';
-    const SCOPE_MANDATES_WRITE          = 'mandates.write';
-    const SCOPE_SUBSCRIPTIONS_READ      = 'subscriptions.read';
-    const SCOPE_SUBSCRIPTIONS_WRITE     = 'subscriptions.write';
-    const SCOPE_PROFILES_READ           = 'profiles.read';
-    const SCOPE_PROFILES_WRITE          = 'profiles.write';
-    const SCOPE_INVOICES_READ           = 'invoices.read';
-    const SCOPE_SETTLEMENTS_READ        = 'settlements.read';
-    const SCOPE_ORDERS_READ             = 'orders.read';
-    const SCOPE_ORDERS_WRITE            = 'orders.write';
-    const SCOPE_SHIPMENTS_READ          = 'shipments.read';
-    const SCOPE_SHIPMENTS_WRITE         = 'shipments.write';
-    const SCOPE_ORGANIZATIONS_READ      = 'organizations.read';
-    const SCOPE_ORGANIZATIONS_WRITE     = 'organizations.write';
-    const SCOPE_ONBOARDING_READ         = 'onboarding.read';
-    const SCOPE_ONBOARDING_WRITE        = 'onboarding.write';
-    const SCOPE_PAYMENT_LINKS_READ      = 'payment-links.read';
-    const SCOPE_PAYMENT_LINKS_WRITE     = 'payment-links.write';
-    const SCOPE_BALANCES_READ           = 'balances.read';
-    const SCOPE_TERMINALS_READ          = 'terminals.read';
-    const SCOPE_TERMINALS_WRITE         = 'terminals.write';
-    const SCOPE_BALANCE_TRANSFERS_READ  = 'balance-transfers.read';
+    const SCOPE_PAYMENTS_READ = 'payments.read';
+    const SCOPE_PAYMENTS_WRITE = 'payments.write';
+    const SCOPE_SESSIONS_READ = 'sessions.read';
+    const SCOPE_SESSIONS_WRITE = 'sessions.write';
+    const SCOPE_REFUNDS_READ = 'refunds.read';
+    const SCOPE_REFUNDS_WRITE = 'refunds.write';
+    const SCOPE_CUSTOMERS_READ = 'customers.read';
+    const SCOPE_CUSTOMERS_WRITE = 'customers.write';
+    const SCOPE_MANDATES_READ = 'mandates.read';
+    const SCOPE_MANDATES_WRITE = 'mandates.write';
+    const SCOPE_SUBSCRIPTIONS_READ = 'subscriptions.read';
+    const SCOPE_SUBSCRIPTIONS_WRITE = 'subscriptions.write';
+    const SCOPE_PROFILES_READ = 'profiles.read';
+    const SCOPE_PROFILES_WRITE = 'profiles.write';
+    const SCOPE_INVOICES_READ = 'invoices.read';
+    const SCOPE_SETTLEMENTS_READ = 'settlements.read';
+    const SCOPE_ORDERS_READ = 'orders.read';
+    const SCOPE_ORDERS_WRITE = 'orders.write';
+    const SCOPE_SHIPMENTS_READ = 'shipments.read';
+    const SCOPE_SHIPMENTS_WRITE = 'shipments.write';
+    const SCOPE_ORGANIZATIONS_READ = 'organizations.read';
+    const SCOPE_ORGANIZATIONS_WRITE = 'organizations.write';
+    const SCOPE_ONBOARDING_READ = 'onboarding.read';
+    const SCOPE_ONBOARDING_WRITE = 'onboarding.write';
+    const SCOPE_PAYMENT_LINKS_READ = 'payment-links.read';
+    const SCOPE_PAYMENT_LINKS_WRITE = 'payment-links.write';
+    const SCOPE_BALANCES_READ = 'balances.read';
+    const SCOPE_TERMINALS_READ = 'terminals.read';
+    const SCOPE_TERMINALS_WRITE = 'terminals.write';
+    const SCOPE_BALANCE_TRANSFERS_READ = 'balance-transfers.read';
     const SCOPE_BALANCE_TRANSFERS_WRITE = 'balance-transfers.write';
+    const SCOPE_BALANCE_REPORTS_READ = 'balance-reports.read';
+    const SCOPE_BUSINESS_ACCOUNTS_READ = 'business-accounts.read';
+    const SCOPE_BUSINESS_ACCOUNTS_WRITE = 'business-accounts.write';
+    const SCOPE_BUSINESS_ACCOUNT_DRAFT_TRANSFERS_READ = 'business-account-draft-transfers.read';
+    const SCOPE_BUSINESS_ACCOUNT_DRAFT_TRANSFERS_WRITE = 'business-account-draft-transfers.write';
+    const SCOPE_DISPUTES_READ = 'disputes.read';
+    const SCOPE_DISPUTES_WRITE = 'disputes.write';
+    const SCOPE_EVENTS_READ = 'events.read';
+    const SCOPE_FILES_READ = 'files.read';
+    const SCOPE_FILES_WRITE = 'files.write';
+    const SCOPE_SALES_INVOICES_READ = 'sales-invoices.read';
+    const SCOPE_SALES_INVOICES_WRITE = 'sales-invoices.write';
+    const SCOPE_UNMATCHED_CREDIT_TRANSFERS_READ = 'unmatched-credit-transfers.read';
+    const SCOPE_UNMATCHED_CREDIT_TRANSFERS_WRITE = 'unmatched-credit-transfers.write';
+    const SCOPE_WEBHOOKS_READ = 'webhooks.read';
+    const SCOPE_WEBHOOKS_WRITE = 'webhooks.write';
 
     /**
      * @var string
